@@ -9,8 +9,8 @@ It was a nice beginner project for Android Jetpack compose for me and got know a
 Jetpack compose, MVVM architecture and many more things.
 
 ## TODO
-[] Currently, the service is running in background even if the application is closed from the 'Recent apps'. Need to fix it.
-[] Proper validation checks are required for the input in text field.
+- [ ] Currently, the service is running in background even if the application is closed from the 'Recent apps'. Need to fix it.
+- [ ] Proper validation checks are required for the input in text field.
     - Only 1 decimal point should be there
     - Only digits are allowed
     - If decimal point is in starting then add the 0.
